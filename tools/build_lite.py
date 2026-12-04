@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-build_lite.py v2 (2026-09-23) — multilingual no-script Lite pages for all seven *ispqosd sites.
+build_lite.py v2 (2026-09-23) — multilingual no-script Lite pages for all nine *ispqosd sites (sz/ls added 2026-12-04).
 
 Usage:
-    python3 build_lite.py <dir-containing-the-seven-*ispqosd-clones> [--check]
+    python3 build_lite.py <dir-containing-the-nine-*ispqosd-clones> [--check]
 
 For every site it:
   1. reads <site>/index.html and extracts
@@ -53,6 +53,12 @@ SITES = {
   "naispqosd": dict(site="na", country="Namibia", title="Namibia ISP Tracker", regulator="CRAN",
                     eyebrow="Independent tracker · CRAN-licensed providers", sms=None,
                     source="provider data from company reports and CRAN publications"),
+  "esispqosd": dict(site="sz", country="Eswatini", title="Eswatini ISP Tracker", regulator="ESCCOM",
+                    eyebrow="Independent tracker · ESCCOM-licensed providers", sms=None,
+                    source="provider data from ESCCOM sector reports and company results"),
+  "leispqosd": dict(site="ls", country="Lesotho", title="Lesotho ISP Tracker", regulator="LCA",
+                    eyebrow="Independent tracker · LCA-licensed providers", sms=None,
+                    source="provider data from LCA reports and company reports"),
 }
 
 # site -> {chip code: (strings key, low_confidence_note or None)}
@@ -69,6 +75,8 @@ LITE_REUSE = {
                       "so lower confidence.")},
   "mw": {"ny": ("ny", None)},
   "na": {"tn": ("tn", None)},
+  "sz": {},                      # siSwati: no draft anywhere yet
+  "ls": {"st": ("st", None)},    # Sesotho == South Africa's / Zimbabwe's Sesotho (ISO 639-1 st)
 }
 
 FIELD_RE = {
