@@ -16,6 +16,11 @@ The version number shown here matches the `<meta name="app-version">` tag in `in
   switches, feedback, translations; contacts as counts only), returned as email-ready HTML + a CSV
   attachment. Not callable by visitors. Used by the scheduled report emails (see the `ispqos-reports` skill).
 
+## [0.9.1] — 2026-12-17
+
+### Changed
+- Brand footer switched to the Matokipedo footer v1 used on every Ed site: dark bar, rounded logo, grey "Live infrastructure monitoring by" with **Matokipedo** in bold gold.
+
 ## [0.9.0] — 2026-10-20
 
 ### Added

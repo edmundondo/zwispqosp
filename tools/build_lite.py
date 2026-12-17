@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-build_lite.py v2 (2026-09-23) — multilingual no-script Lite pages for all nine *ispqosd sites (sz/ls added 2026-12-04).
+build_lite.py v2.1 (2026-12-17: Matokipedo footer v1 on every Lite page; v2 2026-09-23) — multilingual no-script Lite pages for all nine *ispqosd sites (sz/ls added 2026-12-04).
 
 Usage:
     python3 build_lite.py <dir-containing-the-nine-*ispqosd-clones> [--check]
@@ -225,6 +225,12 @@ def render(cfg, version, providers, chips, lang, lite_langs):
     {cfg['title']} &middot; {cfg['source']} &middot; Matokipedo &middot; independent, not affiliated with {cfg['regulator']} or any provider
     <div class="version">v{version}</div>
   </footer>
+  <!-- MATOKIPEDO FOOTER v1 (required on every Ed document) -->
+  <div class="mk-footer" style="display:flex;align-items:center;justify-content:center;gap:14px;background:#16171C;padding:18px 24px;margin-top:24px;border-radius:12px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact">
+    <img loading="lazy" src="matokipedo-logo-80.jpg" alt="Matokipedo" width="40" height="40" style="border-radius:10px;display:block">
+    <span style="color:#9A9CA5;font-size:16px">Live infrastructure monitoring by <b style="color:#D4A93A;font-weight:700">Matokipedo</b></span>
+  </div>
+  <!-- /MATOKIPEDO FOOTER -->
 </div>
 </body>
 </html>
